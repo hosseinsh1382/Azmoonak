@@ -29,7 +29,7 @@ func (p PostgresUserRepository) GetByUsername(s string) (*model.User, error) {
 	}
 	return &user, nil
 }
-	
+
 func (p PostgresUserRepository) Update(id int, user *model.User) error {
 	var u model.User
 
