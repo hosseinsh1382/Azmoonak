@@ -4,7 +4,7 @@ import (
 	"gorm.io/gorm"
 )
 
-type option struct {
+type Option struct {
 	Model      gorm.Model `gorm:"embedded"`
 	Text       string     `json:"text"`
 	IsCorrect  bool       `json:"is_correct"`

@@ -1,6 +1,6 @@
 package model
 
-type user struct {
+type User struct {
 	ID       int `json:"id" gorm:"primary_key;autoincrement"`
 	Name     string
 	Username string

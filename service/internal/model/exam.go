@@ -4,10 +4,11 @@ import (
 	"gorm.io/gorm"
 )
 
-type exam struct {
+type Exam struct {
 	Model       gorm.Model `gorm:"embedded"`
 	Title       string
 	Description string
 	OwnerID     uint
-	Owner       user `gorm:"foreignKey:OwnerID"`
+	Owner       User       `gorm:"foreignKey:OwnerID"`
+	Questions   []Question `gorm:"foreignKey:ExamID"`
 }
